@@ -1,0 +1,59 @@
+import java.util.*;
+
+class StringX
+{
+    public static String Trim(String str)
+    {
+        int i = 0,iStart = 0,iEnd = 0;
+
+        char Arr[] = str.toCharArray();   // _ _ _jay_ _ Ganesh_ _ _
+    
+        if(Arr[0] == ' ')
+        {
+            while((Arr[i] == ' ') && i < Arr.length)
+            {
+                i++;
+            }
+        }
+        iStart = i;
+
+        i = 0;
+        i = Arr.length-1;
+
+        if(Arr[Arr.length-1] == ' ')
+        {
+            while(Arr[i]  == ' ')
+            {
+                i--;
+            }
+        }
+        iEnd = i;
+
+        char Brr[] = new char[iEnd-iStart+1];
+        int j = 0;
+
+        for(i = iStart, j = 0; i <= iEnd; i++,j++)
+        {
+            Brr[j] = Arr[i];
+        }
+        return new String(Brr);
+    }
+}
+
+public class program488
+{
+    public static void main(String A[])
+    {
+        Scanner sobj = new Scanner(System.in);
+
+        System.out.println("Enter the string : ");
+        String str = sobj.nextLine();
+
+        char Arr[] = {'a','b','c','d','e','f'};
+
+        String s = new String(Arr);
+
+
+
+    }   
+}
